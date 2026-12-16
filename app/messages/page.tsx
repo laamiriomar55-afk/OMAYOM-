@@ -1,0 +1,1 @@
+export default function MessagesPage(){return <main className="container" style={{padding:"40px 0"}}><div className="panel"><h1>Messages</h1><p className="muted">Buyer-seller messaging will be implemented in a later version.</p></div></main>;}
